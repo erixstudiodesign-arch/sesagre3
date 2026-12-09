@@ -4,7 +4,7 @@
   "private": true,
   "description": "Site estático da SESAGRE - locação de máquinas pesadas",
   "scripts": {
-    "build:css": "tailwindcss -c tailwind.config.js -i assets/css/input.css -o assets/css/styles.css --minify"
+    "build:css": "tailwindcss -c tailwind.config.js -i sesagre3/css/input.css -o sesagre3/css/styles.css --minify"
   },
   "devDependencies": {
     "tailwindcss": "3.4.19"

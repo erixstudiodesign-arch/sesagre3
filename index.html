@@ -456,7 +456,7 @@
       [excavatorSrc]: ['ESCAVAÇÕES PROFUNDAS', 'DEMOLIÇÕES', 'ABERTURA DE VALAS', 'REMOÇÃO DE GRANDES VOLUMES DE TERRA E ROCHA'],
       [retroSrc]: ['OBRAS URBANAS', 'PEQUENAS ESCAVAÇÕES', 'TRANSPORTE LEVE DE MATERIAIS', 'ABERTURA DE VALAS PARA TUBULAÇÃO'],
       [mecanicaSrc]: ['CARREGAR CAMINHÕES E CAÇAMBAS RAPIDAMENTE', 'MOVIMENTAR GRANDES QUANTIDADES DE AREIA,BRITA , TERRA OU ENTULHO PELO CANTEIRO'],
-      [tratorSrc]: ['ABERTURA DE CAMINHOS', 'DESMATAMENTO AUTORIZADO', 'NIVELAMENTO BRUTO E EMPURRÃO DE TERRA EM SOLOS ALAGADOS OU INGREMES'],
+      [tratorSrc]: ['ABERTURA DE CAMINHOS', 'DESMATAMENTO AUTORIZADO', 'NIVELAMENTO BRUTO E EMPURRÃO DE TERRA EM SOLOS ALAGADOS OU ?NGREMES'],
       [motoniveladoraSrc]: ['ESPALHAR O MATERIAL E CRIAR O NIVELAMENTO EXATO DA PISTA', 'GARANTIR A INCLINAÇÃO PERFEITA PARA O ESCOAMENTO DA ÁGUA E PARA RECEBER O ASFALTO'],
       [roloSrc]: ['COMPACTAR O SOLO E ASFALTO ELIMINANDO BOLHAS DE AR', 'GARANTIR QUE O TERRENO NÃO AFUNDE OU CEDA NO FUTURO']
     };
@@ -506,7 +506,7 @@
       image.classList.add('is-changing');
       image.src = slide.src;
       if ('srcset' in image) image.srcset = `${slide.src.replace('/catalog/', '/catalog/1280/')} 1280w, ${slide.src} 1920w`;
-      document.getElementById('catalog').style.setProperty('--catalog-bg', `url('../${slide.src.replace(/^assets\//, '')}')`);
+      document.getElementById('catalog').style.setProperty('--catalog-bg', `url('../${slide.src.replace(/^sesagre3\//, '')}')`);
       image.alt = slide.label;
       if (machineLabel) {
         const labelText = slideLabels[slide.src] || '';
@@ -555,11 +555,8 @@
   document.addEventListener('click', event => {
     const link = event.target.closest('[data-slide]');
     if (!link) return;
-    event.preventDefault();
     const index = Number(link.dataset.slide);
-    if (typeof window.showCatalogSlide === 'function') window.showCatalogSlide(index);
-    const catalog = document.getElementById('catalog');
-    window.scrollTo({ top: catalog.offsetTop, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    if (!Number.isNaN(index) && typeof window.showCatalogSlide === 'function') window.showCatalogSlide(index);
   });
 
   // Quote Form Submission

@@ -315,7 +315,7 @@
     const blueBarText = document.querySelector('.hero-blue-bar-text');
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const connection = navigator.connection || {};
-    const lowData = connection.saveData === true || ['2g', 'slow-2g'].indexOf(connection.effectiveType) >= 0;
+    const saveData = connection.saveData === true;
     const mobile = window.matchMedia('(max-width: 760px)').matches;
     const poster = 'sesagre3/hero-frames/fast_043_1080.webp';
     const frameInterval = mobile ? 42 : 25;
@@ -331,8 +331,11 @@
     };
     // Segurança: cabeçalho e CTA nunca ficam ocultos por mais de 2,5 s.
     window.setTimeout(revealAfterHero, 2500);
-    heroMachine.addEventListener('error', revealAfterHero);
-    if (reducedMotion.matches || lowData) {
+    heroMachine.addEventListener('error', () => {
+      heroMachine.src = poster;
+      revealAfterHero();
+    }, { once: true });
+    if (reducedMotion.matches || saveData) {
       heroMachine.src = poster;
       revealAfterHero();
       return;

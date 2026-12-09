@@ -330,3 +330,23 @@ body{scrollbar-color:#011B57 #e8eef6}
    que qualquer conteúdo possa ser rolado para cima dele. */
 body.has-cookie-notice{padding-bottom:var(--cookie-notice-space,0px);}
 #cookie-notice{max-height:min(280px,42vh);overflow-y:auto;overscroll-behavior:contain;}
+@media (max-width: 640px){
+  #cookie-notice{left:12px;right:12px;bottom:12px;max-height:min(210px,34vh);}
+  #cookie-notice > div{padding:12px !important;}
+  #cookie-notice #cookie-title{font-size:12px;line-height:16px;}
+  #cookie-notice #cookie-desc{font-size:11px;line-height:17px;margin-top:6px;}
+  #cookie-notice #cookie-details{margin-top:6px;padding-top:6px;}
+  #cookie-notice #cookie-details p,#cookie-notice #cookie-details li{font-size:11px;line-height:16px;}
+  #cookie-notice .cookie-accept,#cookie-notice .cookie-decline,#cookie-notice .cookie-details-toggle{padding:8px 10px !important;font-size:10px !important;line-height:14px;}
+  #cookie-notice .cookie-close svg{width:18px;height:18px;}
+}
+
+/* Menu mobile */
+.mobile-menu-toggle{cursor:pointer}
+.mobile-menu-toggle:hover{background:#f8fafc}
+.mobile-menu-toggle:focus-visible{outline:2px solid #011B57;outline-offset:2px}
+.mobile-nav{background:#fff;border-top:1px solid #e5e7eb;padding:8px 16px 14px;box-shadow:0 10px 20px rgba(1,27,87,.08)}
+.mobile-nav-link{display:block;padding:12px 8px;color:#111827;font:700 12px/1.2 Montserrat,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;border-radius:8px;text-decoration:none}
+.mobile-nav-link:hover,.mobile-nav-link:focus-visible{background:#f1f5f9;color:#011B57;outline:none}
+.mobile-nav-link + .mobile-nav-link{border-top:1px solid #eef2f7}
+@media (min-width:1024px){.mobile-nav,.mobile-menu-toggle{display:none !important}}

@@ -303,7 +303,7 @@
 <!-- ========================================================================= -->
 <!-- 6. FINAL HIGH-IMPACT CTA BANNER                                           -->
 <!-- ========================================================================= -->
-<section class="w-full py-space-xl px-margin relative overflow-hidden" style="background:#fe6b00;"><div class="max-w-[1320px] mx-auto relative z-10"><div class="flex flex-col lg:flex-row items-center justify-between gap-space-md text-center lg:text-left"><div class="flex items-center gap-space-md"><div class="hidden sm:flex w-16 h-16 rounded-full bg-white text-[#011B57] items-center justify-center flex-shrink-0 shadow-2xl"><svg class="icon text-[34px]" aria-hidden="true"><use href="#i-call"/></svg></div><div><div class="font-label-data text-caption uppercase tracking-wider font-extrabold text-[#011B57]">Fale conosco</div><div class="flex flex-wrap items-center gap-space-md"><a class="font-headline-xl text-headline-lg lg:text-headline-xl uppercase font-black tracking-tight text-[#011B57] mt-0.5 hover:underline" href="tel:+558137212008">(81) 3721-2008</a><a class="press-feedback inline-flex items-center justify-center rounded-lg bg-[#011B57] px-space-lg py-3 font-headline-sm text-body-sm font-bold uppercase tracking-wider text-white transition-colors hover:bg-[#153e6b]" href="https://wa.me/5581999861750" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a></div></div></div></div></div></section>
+<section class="w-full py-space-xl px-margin relative overflow-hidden" style="background:#fe6b00;"><div class="max-w-[1320px] mx-auto relative z-10"><div class="flex flex-col lg:flex-row items-center justify-between gap-space-md text-center lg:text-left"><div class="flex items-center gap-space-md"><div class="hidden sm:flex w-16 h-16 rounded-full bg-white text-[#011B57] items-center justify-center flex-shrink-0 shadow-2xl"><svg class="icon text-[34px]" aria-hidden="true"><use href="#i-call"/></svg></div><div><div class="font-label-data text-caption uppercase tracking-wider font-extrabold text-[#011B57]">Fale conosco</div><div class="flex flex-wrap items-center gap-space-md"><a class="font-headline-xl text-headline-lg lg:text-headline-xl uppercase font-black tracking-tight text-[#011B57] mt-0.5 hover:underline" href="tel:+558137212008">(81) 3721-2008</a><a class="press-feedback hidden sm:inline-flex items-center justify-center rounded-lg bg-[#011B57] px-space-lg py-3 font-headline-sm text-body-sm font-bold uppercase tracking-wider text-white transition-colors hover:bg-[#153e6b]" href="https://wa.me/5581999861750" target="_blank" rel="noopener noreferrer">Chamar no WhatsApp</a></div></div></div></div></div></section>
 </div>
 <!-- Interactive Client-side Scripting -->
 <script>
@@ -766,6 +766,7 @@
   }
   var mapLoadButton = document.getElementById('map-load-btn');
   if (mapLoadButton) mapLoadButton.addEventListener('click', function () { loadMap(); hideCookieNotice('accepted'); });
+  if (window.matchMedia && window.matchMedia('(max-width: 767px)').matches) loadMap();
 
   function updateCookieSpacing() {
     if (!cookieNotice) return;

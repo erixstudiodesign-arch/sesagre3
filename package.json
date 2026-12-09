@@ -1,0 +1,12 @@
+{
+  "name": "sesagre-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site estático da SESAGRE - locação de máquinas pesadas",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i assets/css/input.css -o assets/css/styles.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.19"
+  }
+}

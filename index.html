@@ -253,11 +253,11 @@
 </div>
 <div class="bg-surface-container-lowest rounded-2xl shadow-xl overflow-hidden border border-surface-container">
 <div class="grid grid-cols-1 lg:grid-cols-12">
-<div class="lg:col-span-8 relative w-full h-[320px] sm:h-[420px] lg:h-auto lg:min-h-[520px]">
-<div class="absolute inset-0 flex flex-col items-center justify-center gap-4 bg-[#e8eef6] p-6 text-center" id="map-consent-placeholder">
-<svg class="icon h-10 w-10 text-[#011B57]" aria-hidden="true"><use href="#i-location_on"/></svg>
+<div class="lg:col-span-8 relative w-full map-panel">
+<div class="absolute inset-0 flex flex-col items-center gap-4 bg-[#e8eef6] p-6 text-center map-consent-placeholder" id="map-consent-placeholder">
+<svg class="icon h-10 w-10 shrink-0 text-[#011B57]" aria-hidden="true"><use href="#i-location_on"/></svg>
 <p class="font-body-sm text-body-sm text-[#111827]">O mapa do Google só é carregado após sua confirmação e pode definir cookies próprios. Se preferir, use o link abaixo.</p>
-<button type="button" class="press-feedback rounded-lg bg-[#011B57] px-space-lg py-3 font-headline-sm text-body-sm font-bold uppercase tracking-wider text-white transition-colors hover:bg-[#153e6b]" id="map-load-btn">Carregar mapa</button>
+<button type="button" class="press-feedback shrink-0 rounded-lg bg-[#011B57] px-space-lg py-3 font-headline-sm text-body-sm font-bold uppercase tracking-wider text-white transition-colors hover:bg-[#153e6b]" id="map-load-btn">Carregar mapa</button>
 <a class="font-body-sm text-body-sm text-[#011B57] underline underline-offset-2" href="https://www.google.com/maps/search/?api=1&query=R.+Costa+Carvalho%2C+10+-+Agamenon+Magalh%C3%A3es%2C+Caruaru+-+PE%2C+55030-575" target="_blank" rel="noopener noreferrer">Abrir no Google Maps</a>
 </div>
 <div class="absolute inset-0 hidden" id="map-container"><iframe class="w-full h-full border-0" data-src="https://www.google.com/maps?q=R.+Costa+Carvalho%2C+10+-+Agamenon+Magalh%C3%A3es%2C+Caruaru+-+PE%2C+55030-575&output=embed" title="Mapa de localização da SESAGRE em Caruaru, PE" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>

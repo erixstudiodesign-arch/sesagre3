@@ -10,7 +10,7 @@
 @media (max-width: 760px){
   .hero{min-height:440px !important;}
   .hero-logo{top:24px !important;width:min(74%,520px) !important;}
-  .hero-image{left:50% !important;top:calc(50% + 52px) !important;width:min(168%,980px) !important;}
+  .hero-image{left:45% !important;top:calc(50% + 52px) !important;width:min(168%,980px) !important;}
   .site-header .header-logo img{height:42px !important;width:auto !important;}
   .site-header .header-cta{padding:8px 10px !important;font-size:9px !important;line-height:1.1 !important;letter-spacing:.04em !important;white-space:nowrap !important;}
   .mobile-menu-toggle{width:40px !important;height:40px !important;}
@@ -59,7 +59,7 @@ iframe{max-width:100%}
   .site-header .max-w-\[1320px\].mx-auto.px-margin.h-10{padding-left:1rem;padding-right:1rem}
   .hero{min-height:clamp(360px,72svh,440px)}
   .hero-logo{width:min(78%,520px)}
-  .hero-image{width:min(160%,920px)}
+  .hero-image{left:45%;width:min(160%,920px)}
   .catalog-slider{max-width:100%}
   .catalog-slide-stack{width:min(92%,760px);transform:translateY(-6%)}
   .catalog-arrow-prev{left:4px}
